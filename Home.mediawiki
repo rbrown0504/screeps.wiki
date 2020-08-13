@@ -1,7 +1,5 @@
 Welcome to the screeps wiki!
 
-[This is a new page]
-
 # Harvester
 
 * Harvest energy
