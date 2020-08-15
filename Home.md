@@ -1,5 +1,9 @@
 Welcome to the screeps wiki!
 
+# Deposit
+
+A deposit is defined as any spawn or extension with open energy.
+
 # Harvester
 
 * Harvest energy
